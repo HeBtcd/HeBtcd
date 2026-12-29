@@ -5,6 +5,6 @@
   </picture>
 </a>
 
-I make games. Sometimes I make the tools to make them.
+I make games. I build tools that let AI agents playtest them.
 
 [My desk](https://hexson.dev/) &nbsp;&nbsp; [X](https://x.com/hebtcd) &nbsp;&nbsp; [Email](mailto:qwt7894561230@gmail.com)
