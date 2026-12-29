@@ -7,28 +7,16 @@
 
 I make games. I build tools for game developers and AI agents.
 
-## Harness Engineering
+Change a combat rule and the same fight can end differently. Where did the two runs first diverge? I built [doghouse](https://github.com/HeBtcd/doghouse) to replay the same inputs under different rules and find that exact step. When the difference is easier to see than to describe, [okdiff](https://github.com/HeBtcd/okdiff) traces motion across frames.
 
-- [skills](https://github.com/HeBtcd/skills) gives coding agents reusable guidance for design, review and performance analysis.
-- [lambda-ray](https://github.com/HeBtcd/lambda-ray) checks code for side effects and mutations and reports their source locations.
-- [unity-editor-simulator](https://github.com/HeBtcd/unity-editor-simulator) drives real Unity Editor windows and checks which controls receive clicks and keyboard focus.
-- [stylus](https://github.com/HeBtcd/stylus) turns recordings and input events into annotated frames and zoomed replays for reviewers.
+### Harness Engineering
 
-## Figma to Unity
+When an agent changes a Unity editor tool, I want to see what happens when it actually clicks a button. [unity-editor-simulator](https://github.com/HeBtcd/unity-editor-simulator) drives a real editor window and checks which control received the click. With [stylus](https://github.com/HeBtcd/stylus), I can review the recording one click at a time.
 
-[figma-unity-roundtrip](https://github.com/HeBtcd/figma-unity-roundtrip) syncs design changes into existing Unity prefabs while preserving script references and local overrides.
+Some decisions still need judgment. I keep my approach to design reviews and performance investigations in [skills](https://github.com/HeBtcd/skills). For rules I can check mechanically, like whether a function writes to shared state, I use [lambda-ray](https://github.com/HeBtcd/lambda-ray).
 
-- [figma-format](https://github.com/HeBtcd/figma-format) reads and writes Kiwi data in .fig files.
-- [figma-adapter](https://github.com/HeBtcd/figma-adapter) converts offline files and plugin exports into a shared design model.
-- [figma-graph](https://github.com/HeBtcd/figma-graph) builds meshes for vector fills and strokes in C#.
-- [figma-headless](https://github.com/HeBtcd/figma-headless) lets agents inspect, edit and export Figma documents through MCP.
+### Figma to Unity
 
-## Gameplay
+A prefab keeps changing after the first import. Artists revise the design and programmers wire up scripts in Unity. I built [figma-unity-roundtrip](https://github.com/HeBtcd/figma-unity-roundtrip) so the next design update can land without undoing that work.
 
-[doghouse](https://github.com/HeBtcd/doghouse) replays the same inputs under different rules to find the first step where results diverge. [okdiff](https://github.com/HeBtcd/okdiff) traces motion and flags flicker across frames.
-
-## Unity libraries
-
-[refactor-op](https://github.com/refactor-op) includes [attribute evaluation](https://github.com/refactor-op/com.refactor.gas) and [UI lifecycle management](https://github.com/refactor-op/com.refactor.ugui.views).
-
-[My desk](https://hexson.dev/) &nbsp;&nbsp; [X](https://x.com/hebtcd) &nbsp;&nbsp; [Email](mailto:qwt7894561230@gmail.com)
+My Unity libraries live at [refactor-op](https://github.com/refactor-op). I write at [hexson.dev](https://hexson.dev/) and post on [X](https://x.com/hebtcd). You can also [email me](mailto:qwt7894561230@gmail.com).
